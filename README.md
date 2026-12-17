@@ -14,11 +14,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-C             6 hrs 13 mins         OOOOOOOOOOOOOOo..........   57.47 %
-TypeScript    1 hr 41 mins          OOOO.....................   15.58 %
-Other         1 hr 31 mins          OOO0.....................   14.01 %
-Markdown      31 mins               Oo.......................   04.85 %
-Bash          15 mins               0........................   02.34 %
+C             6 hrs 15 mins         OOOOOOOOOOOOOOO..........   59.87 %
+Other         1 hr 26 mins          OOOo.....................   13.71 %
+Markdown      48 mins               OO.......................   07.76 %
+YAML          46 mins               OO.......................   07.34 %
+Nix           19 mins               0........................   03.18 %
 ```
 
 <!--END_SECTION:waka-->
