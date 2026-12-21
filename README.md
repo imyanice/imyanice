@@ -14,11 +14,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-TypeScript   1 hr 48 mins          OOOOOOOOOOOOOOo..........   57.57 %
-Other        56 mins               OOOOOOO0.................   30.00 %
-C            15 mins               OO.......................   08.03 %
-JSON         8 mins                O........................   04.26 %
-Rust         0 secs                .........................   00.11 %
+TypeScript   1 hr 48 mins          OOOOOOOOOOOOOOOOOOOOO0...   86.85 %
+C            8 mins                O0.......................   06.50 %
+JSON         8 mins                O0.......................   06.43 %
+Rust         0 secs                .........................   00.17 %
+Markdown     0 secs                .........................   00.03 %
 ```
 
 <!--END_SECTION:waka-->
