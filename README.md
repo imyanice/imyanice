@@ -14,10 +14,8 @@
 <!--START_SECTION:waka-->
 
 ```txt
-TypeScript   1 hr 39 mins          OOOOOOOOOOOOOOOOOOOOOOO..   92.46 %
+TypeScript   1 hr 39 mins          OOOOOOOOOOOOOOOOOOOOOOO..   92.51 %
 JSON         8 mins                OO.......................   07.49 %
-Markdown     0 secs                .........................   00.03 %
-Java         0 secs                .........................   00.02 %
 ```
 
 <!--END_SECTION:waka-->
